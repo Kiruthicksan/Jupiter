@@ -1,0 +1,12 @@
+.recommended-btns{
+    display: flex;
+    margin-left: 21rem;
+    gap: 1rem;
+}
+
+.re-title{
+    margin-left: 21rem;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 1.5rem;
+}

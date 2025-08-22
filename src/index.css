@@ -11,6 +11,7 @@
 
 body{
     background-color: #121212;
+    color: white;
 }
 
 a{
@@ -23,12 +24,21 @@ li{
     list-style: none;
 }
 
-button{
+.btns{
     padding: 10px 20px;
     border: none;
     background: transparent;
-    border: 1px solid #ccc;
+    border: 1px solid #444;
     border-radius: 0.8rem;
     color: #323232;
     cursor: pointer;
+    color: white;
+    transition: all 0.3s ease;
+
+}
+
+.btns:hover{
+    background-color: #bb86fc;
+    color: #121212;
+    border-color: #BB86FC
 }

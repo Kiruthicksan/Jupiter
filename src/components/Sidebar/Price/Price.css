@@ -1,0 +1,61 @@
+.price{
+    margin-left: 30px;
+}
+
+
+.price-title{
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #E0E0E0; 
+  margin-top: 20px;
+   margin-left: 20px;
+  
+}
+
+
+.sidebar-items {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+
+}
+
+
+.sidebar-label-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+  cursor: pointer;
+  user-select: none; 
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+
+.sidebar-label-container:hover {
+  background-color: #2C2C2C; 
+}
+
+
+.sidebar-label-container input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #BB86FC; 
+}
+
+
+.list {
+  color: #E0E0E0; 
+  font-size: 1rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+
+.sidebar-label-container input[type="radio"]:checked ~ .list {
+  color: #BB86FC; 
+  font-weight: 600;
+}

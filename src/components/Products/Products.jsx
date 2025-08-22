@@ -27,7 +27,9 @@ const Products = () => {
           <div className="card-price">
             <del>₹ 1500</del>
             <span className="discounted-price">₹ 1299</span>
-            
+             <div className="bag-icon">
+            <BsFillBagHeartFill />
+          </div>
           </div>
  
           

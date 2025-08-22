@@ -6,7 +6,10 @@
   padding-left: 1rem;
   padding-right: 1rem;
   background-color: #181818;
-  border-bottom: 1px solid #2C2C2C
+  border-bottom: 1px solid #2C2C2C;
+  position:sticky;
+  top: 0;
+  z-index: 1000;
 }
 
 .brand {
