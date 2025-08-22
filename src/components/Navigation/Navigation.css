@@ -1,0 +1,45 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  background-color: #181818;
+  border-bottom: 1px solid #2C2C2C
+}
+
+.brand {
+  background: transparent;
+}
+
+.brand-name {
+  font-size: 2rem;
+  color: chocolate;
+  letter-spacing: 1.5px;
+  background: transparent;
+}
+
+.search-input {
+  padding: 12px 20px;
+  border: none;
+  outline: none;
+  background-color: #1e1e1e;
+  color:  #F5F5F5;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+}
+
+.profile-icons {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-right: 1.5rem;
+  background-color: transparent;
+}
+
+.profile-icons .nav-icons{
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: transparent;
+}
